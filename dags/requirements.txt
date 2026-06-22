@@ -1,0 +1,20 @@
+# Core
+apache-airflow==2.10.4
+
+# Providers
+apache-airflow-providers-postgres==5.12.0
+
+# Conexión a PostgreSQL (necesario para el hook)
+psycopg2-binary==2.9.9
+
+# Consumo de APIs
+requests==2.31.0
+
+# Manipulación de datos y CSV
+pandas==2.2.2
+
+# (Opcional) Para variables de entorno
+python-dotenv==1.0.1
+
+# (Opcional) Para conexiones SQL adicionales
+SQLAlchemy==2.0.30
