@@ -22,23 +22,23 @@ Incluye ejemplos con **PostgreSQL**, flujos condicionales con `BranchPythonOpera
 
 ## Estructura del repositorio
 
-├── dags/
-│ ├── PostgreSQL/
-│ │ ├── postgres_branch_ops.py
-│ │ ├── postgres_demo.py
-│ │ ├── postgres_join.py
-│ │ ├── postgres_multiple.py
-│ │ ├── postgres_transaccion.py
-│ │ ├── postgres_update_delete.py
-│ │ └── postgres_upsert.py
-│ ├── Branch-Triggers/
-│ │ ├── branch_par_impar.py
-│ │ ├── Comparador_numeros.py
-│ │ ├── contador_letras.py
-│ │ ├── trigger_one_failed.py
-│ │ ├── validador_contrasenas.py
-│ │ └── validador_palindromos.py
-│ └── APIs/
+dags/
+├── PostgreSQL/
+│ ├── postgres_branch_ops.py
+│ ├── postgres_demo.py
+│ ├── postgres_join.py
+│ ├── postgres_multiple.py
+│ ├── postgres_transaccion.py
+│ ├── postgres_update_delete.py
+│ └── postgres_upsert.py
+├── Branch-Triggers/
+│ ├── branch_par_impar.py
+│ ├── Comparador_numeros.py
+│ ├── contador_letras.py
+│ ├── trigger_one_failed.py
+│ ├── validador_contrasenas.py
+│ └── validador_palindromos.py
+├── APIs/
 │ ├── api_paginated.py
 │ ├── api_pokemon.py
 │ └── api_pokemon_multiple.py
